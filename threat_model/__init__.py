@@ -1,0 +1,1 @@
+from .threat_summarizer.summarizer import summarize_threat

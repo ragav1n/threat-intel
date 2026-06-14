@@ -1,0 +1,651 @@
+feeds:
+  # ============================================
+  # SECURITY BLOGS & NEWS (19 sources)
+  # ============================================
+  - name: Cisco Talos
+    url: https://blog.talosintelligence.com/rss/
+    category: malware analysis
+    source_type: blog
+    priority: high
+    reliability: 0.9
+
+  - name: The Hacker News
+    url: https://feeds.feedburner.com/TheHackersNews
+    category: general news
+    source_type: blog
+    priority: medium
+    reliability: 0.7
+
+  - name: Dark Reading
+    url: https://www.darkreading.com/rss.xml
+    category: vulnerability alerts
+    source_type: blog
+    priority: medium
+
+  - name: Krebs on Security
+    url: https://krebsonsecurity.com/feed/
+    category: security news
+    source_type: blog
+    priority: high
+
+  - name: Threatpost
+    url: https://threatpost.com/feed/
+    category: security news
+    source_type: blog
+    priority: medium
+
+  - name: Bleeping Computer
+    url: https://www.bleepingcomputer.com/feed/
+    category: security news
+    source_type: blog
+    priority: high
+
+  - name: Security Affairs
+    url: https://securityaffairs.co/wordpress/feed
+    category: security news
+    source_type: blog
+    priority: medium
+
+  - name: Graham Cluley
+    url: https://grahamcluley.com/feed/
+    category: security news
+    source_type: blog
+    priority: low
+
+  - name: Schneier on Security
+    url: https://www.schneier.com/feed/
+    category: security research
+    source_type: blog
+    priority: medium
+
+  - name: SANS ISC
+    url: https://isc.sans.edu/rssfeed_full.xml
+    category: security research
+    source_type: blog
+    priority: medium
+
+  - name: Malwarebytes Labs
+    url: https://blog.malwarebytes.com/feed/
+    category: malware analysis
+    source_type: blog
+    priority: high
+
+  - name: SentinelOne Blog
+    url: https://www.sentinelone.com/blog/feed/
+    category: threat research
+    source_type: blog
+    priority: high
+
+  - name: Sophos News
+    url: https://news.sophos.com/en-us/feed/
+    category: security news
+    source_type: blog
+    priority: medium
+
+  - name: Trend Micro Research
+    url: https://www.trendmicro.com/en_us/research.html/feed
+    category: threat research
+    source_type: blog
+    priority: high
+
+  - name: Unit 42 (Palo Alto)
+    url: https://unit42.paloaltonetworks.com/feed/
+    category: threat research
+    source_type: blog
+    priority: high
+
+  - name: Microsoft Security Blog
+    url: https://www.microsoft.com/en-us/security/blog/feed/
+    category: threat research
+    source_type: blog
+    priority: high
+
+  - name: Google Project Zero
+    url: https://googleprojectzero.blogspot.com/feeds/posts/default
+    category: vulnerability research
+    source_type: blog
+    priority: critical
+    reliability: 1.0
+
+  - name: Recorded Future
+    url: https://www.recordedfuture.com/feed
+    category: threat intelligence
+    source_type: blog
+    priority: high
+
+  - name: Mandiant Blog
+    url: https://www.mandiant.com/resources/blog/rss.xml
+    category: threat research
+    source_type: blog
+    priority: critical
+    reliability: 1.0
+
+  # ============================================
+  # GOVERNMENT & OFFICIAL SOURCES (4 sources)
+  # ============================================
+  - name: CISA Cybersecurity Advisories
+    url: https://www.cisa.gov/cybersecurity-advisories/all.xml
+    category: official alerts
+    source_type: government
+    priority: critical
+    reliability: 1.0
+
+  - name: CISA Known Exploited
+    url: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
+    category: vulnerability
+    source_type: government
+    priority: critical
+
+  - name: NIST NVD CVE
+    url: https://nvd.nist.gov/feeds/xml/cve/misc/nvd-rss.xml
+    category: vulnerability
+    source_type: government
+    priority: high
+
+  - name: NCSC UK
+    url: https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml
+    category: official alerts
+    source_type: government
+    priority: high
+
+  # ============================================
+  # ABUSE.CH THREAT FEEDS (5 sources)
+  # ============================================
+  - name: URLhaus CSV
+    url: https://urlhaus.abuse.ch/downloads/csv_recent/
+    category: malicious urls
+    source_type: threat_feed
+    priority: high
+
+  - name: Feodo Tracker
+    url: https://feodotracker.abuse.ch/downloads/ipblocklist.txt
+    category: botnet c2
+    source_type: threat_feed
+    priority: high
+
+  - name: SSL Blacklist
+    url: https://sslbl.abuse.ch/blacklist/sslblacklist.csv
+    category: malicious ssl
+    source_type: threat_feed
+    priority: high
+
+  - name: Malware Bazaar
+    url: https://bazaar.abuse.ch/export/txt/sha256/recent/
+    category: malware hashes
+    source_type: threat_feed
+    priority: high
+
+  - name: ThreatFox CSV
+    url: https://threatfox.abuse.ch/export/csv/recent/
+    category: iocs
+    source_type: threat_feed
+    priority: critical
+    reliability: 0.95
+
+  # ============================================
+  # COMMUNITY & OPEN SOURCE INTEL (7 sources)
+  # ============================================
+  - name: OpenPhish
+    url: https://openphish.com/feed.txt
+    category: phishing
+    source_type: threat_feed
+    priority: high
+
+  - name: Blocklist.de
+    url: https://lists.blocklist.de/lists/all.txt
+    category: ip blocklist
+    source_type: threat_feed
+    priority: medium
+
+  - name: Emerging Threats
+    url: https://rules.emergingthreats.net/blockrules/compromised-ips.txt
+    category: compromised ips
+    source_type: threat_feed
+    priority: high
+
+  - name: Spamhaus DROP
+    url: https://www.spamhaus.org/drop/drop.txt
+    category: ip blocklist
+    source_type: threat_feed
+    priority: high
+
+  - name: C2 IntelFeeds
+    url: https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/IPC2s-30day.csv
+    category: c2 servers
+    source_type: threat_feed
+    priority: high
+
+  - name: Botvrij Domains
+    url: https://www.botvrij.eu/data/ioclist.domain.raw
+    category: malicious domains
+    source_type: threat_feed
+    priority: medium
+
+  - name: DigitalSide Threat-Intel
+    url: https://raw.githubusercontent.com/davidonzo/Threat-Intel/master/lists/latestips.txt
+    category: malicious ips
+    source_type: threat_feed
+    priority: medium
+
+  # ============================================
+  # GITHUB REPOSITORIES (7 sources)
+  # ============================================
+  - name: GitHub Malware Zoo
+    url: https://github.com/ytisf/theZoo/commits/master.atom
+    category: malware repo updates
+    source_type: github
+    priority: low
+
+  - name: GitHub YARA Rules
+    url: https://github.com/Yara-Rules/rules/commits/master.atom
+    category: detection rules
+    source_type: github
+    priority: medium
+
+  - name: GitHub Sigma Rules
+    url: https://github.com/SigmaHQ/sigma/commits/master.atom
+    category: detection rules
+    source_type: github
+    priority: medium
+
+  - name: GitHub Atomic Red Team
+    url: https://github.com/redcanaryco/atomic-red-team/commits/master.atom
+    category: attack techniques
+    source_type: github
+    priority: medium
+
+  - name: MITRE ATT&CK
+    url: https://github.com/mitre/cti/commits/master.atom
+    category: attack framework
+    source_type: github
+    priority: high
+
+  - name: LOLBAS Project
+    url: https://github.com/LOLBAS-Project/LOLBAS/commits/master.atom
+    category: living off the land
+    source_type: github
+    priority: medium
+
+  - name: GTFOBins
+    url: https://github.com/GTFOBins/GTFOBins.github.io/commits/master.atom
+    category: unix binaries
+    source_type: github
+    priority: medium
+
+  # ============================================
+  # CVE & VULNERABILITY FEEDS (3 sources)
+  # ============================================
+  - name: Exploit-DB
+    url: https://www.exploit-db.com/rss.xml
+    category: exploits
+    source_type: threat_feed
+    priority: high
+
+  - name: VulnDB
+    url: https://vuldb.com/?rss.recent
+    category: vulnerability
+    source_type: threat_feed
+    priority: medium
+
+  - name: Vulners Blog
+    url: https://vulners.com/rss.xml
+    category: vulnerability
+    source_type: blog
+    priority: medium
+
+  # ============================================
+  # VENDOR SECURITY ADVISORIES (2 sources)
+  # ============================================
+  - name: Cisco Security Advisories
+    url: https://tools.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml
+    category: vendor advisory
+    source_type: blog
+    priority: high
+
+  - name: Fortinet PSIRT
+    url: https://www.fortiguard.com/rss/ir.xml
+    category: vendor advisory
+    source_type: blog
+    priority: high
+
+  # ============================================
+  # ADDITIONAL FEEDS (7 sources)
+  # ============================================
+  - name: CyberCure IPv4
+    url: http://api.cybercure.ai/feed/get_ips
+    category: malicious ips
+    source_type: threat_feed
+    priority: medium
+
+  - name: CyberCure URLs
+    url: http://api.cybercure.ai/feed/get_url
+    category: malicious urls
+    source_type: threat_feed
+    priority: medium
+
+  - name: Tor Bulk Exit List
+    url: https://check.torproject.org/torbulkexitlist
+    category: tor nodes
+    source_type: threat_feed
+    priority: low
+
+  - name: SANS Suspicious Domains High
+    url: https://isc.sans.edu/feeds/suspiciousdomains_High.txt
+    category: malicious domains
+    source_type: threat_feed
+    priority: high
+
+  - name: SANS Suspicious Domains Low
+    url: https://isc.sans.edu/feeds/suspiciousdomains_Low.txt
+    category: malicious domains
+    source_type: threat_feed
+    priority: low
+
+  - name: Firehol Level 1
+    url: https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_level1.netset
+    category: ip blocklist
+    source_type: threat_feed
+    priority: critical
+
+  # ============================================
+  # ADDITIONAL SECURITY VENDORS & RESEARCH (26 sources)
+  # ============================================
+  - name: Securelist (Kaspersky)
+    url: https://securelist.com/feed/
+    category: threat research
+    source_type: blog
+    priority: high
+
+  - name: CrowdStrike Blog
+    url: https://www.crowdstrike.com/blog/feed/
+    category: threat research
+    source_type: blog
+    priority: critical
+
+  - name: Trellix Threat Center
+    url: https://www.trellix.com/en-us/about/newsroom/stories/threat-research.rss
+    category: threat research
+    source_type: blog
+    priority: high
+
+  - name: Check Point Research
+    url: https://research.checkpoint.com/feed/
+    category: threat research
+    source_type: blog
+    priority: high
+
+  - name: ESET WeLiveSecurity
+    url: https://www.welivesecurity.com/feed/
+    category: threat research
+    source_type: blog
+    priority: high
+
+  - name: Symantec Broadcom
+    url: https://symantec-enterprise-blogs.security.com/feed
+    category: threat research
+    source_type: blog
+    priority: high
+
+  - name: Cybereason Blog
+    url: https://www.cybereason.com/blog/rss.xml
+    category: threat research
+    source_type: blog
+    priority: medium
+
+  - name: Proofpoint Threat Insights
+    url: https://www.proofpoint.com/us/threat-insight/rss.xml
+    category: threat research
+    source_type: blog
+    priority: high
+
+  - name: F5 Labs
+    url: https://www.f5.com/labs/articles/threat-intelligence.rss
+    category: threat research
+    source_type: blog
+    priority: medium
+
+  - name: Zscaler Security Research
+    url: https://www.zscaler.com/blogs/security-research/rss.xml
+    category: threat research
+    source_type: blog
+    priority: high
+
+  - name: Trustwave SpiderLabs
+    url: https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/rss/
+    category: threat research
+    source_type: blog
+    priority: medium
+
+  - name: Dragos Threat Intel
+    url: https://www.dragos.com/feed/
+    category: ics security
+    source_type: blog
+    priority: critical
+
+  - name: Flashpoint Blog
+    url: https://flashpoint.io/feed/
+    category: threat intelligence
+    source_type: blog
+    priority: high
+
+  - name: Red Canary Blog
+    url: https://redcanary.com/blog/feed/
+    category: threat research
+    source_type: blog
+    priority: high
+
+  - name: Blackberry Threat Vector
+    url: https://blogs.blackberry.com/en/company/feed
+    category: threat research
+    source_type: blog
+    priority: medium
+
+  - name: Bitdefender Labs
+    url: https://www.bitdefender.com/blog/labs/feed/
+    category: threat research
+    source_type: blog
+    priority: high
+
+  - name: Intezer Blog
+    url: https://intezer.com/feed/
+    category: malware analysis
+    source_type: blog
+    priority: medium
+
+  - name: Rapid7 Blog
+    url: https://blog.rapid7.com/rss/
+    category: vulnerability research
+    source_type: blog
+    priority: high
+
+  - name: Qualys Security Blog
+    url: https://blog.qualys.com/feed
+    category: vulnerability research
+    source_type: blog
+    priority: medium
+
+  - name: Tenable Blog
+    url: https://www.tenable.com/blog/feed
+    category: vulnerability research
+    source_type: blog
+    priority: medium
+
+  - name: Splunk SURGe
+    url: https://www.splunk.com/en_us/blog/security.rss
+    category: threat research
+    source_type: blog
+    priority: medium
+
+  - name: Volexity Blog
+    url: https://www.volexity.com/blog/feed/
+    category: threat research
+    source_type: blog
+    priority: critical
+
+  - name: Malpedia Blog
+    url: https://malpedia.caad.fkie.fraunhofer.de/blog/feed
+    category: malware analysis
+    source_type: blog
+    priority: high
+
+  - name: CIRCL OSINT
+    url: https://www.circl.lu/doc/misp/feed-osint/
+    category: osint
+    source_type: threat_feed
+    priority: high
+
+  - name: Any.Run Malware Trends
+    url: https://any.run/cybersecurity-blog/feed/
+    category: malware analysis
+    source_type: blog
+    priority: high
+
+  - name: OTX AlienVault Pulse
+    url: https://cybersecurity.att.com/blogs/labs-research/rss
+    category: threat intelligence
+    source_type: blog
+    priority: high
+
+  # ============================================
+  # ADDITIONAL GOV & CERT (15 sources)
+  # ============================================
+  - name: CERT-FR Alerts
+    url: https://www.cert.ssi.gouv.fr/feed/
+    category: official alerts
+    source_type: government
+    priority: high
+
+  - name: CERT-EU Advisories
+    url: https://cert.europa.eu/api/v1/advisories/rss
+    category: official alerts
+    source_type: government
+    priority: high
+
+  - name: JPCERT/CC
+    url: https://www.jpcert.or.jp/english/jpcert_en.rdf
+    category: official alerts
+    source_type: government
+    priority: high
+
+  - name: ACSC Alerts (Australia)
+    url: https://www.cyber.gov.au/acsc/view-all-content/alerts/rss
+    category: official alerts
+    source_type: government
+    priority: high
+
+  - name: CERT-NZ Alerts
+    url: https://www.cert.govt.nz/it-specialists/advisories/feed/
+    category: official alerts
+    source_type: government
+    priority: medium
+
+  - name: US-CERT Current Activity
+    url: https://us-cert.cisa.gov/ncas/current-activity.xml
+    category: official alerts
+    source_type: government
+    priority: critical
+
+  - name: CERT Coordination Center
+    url: https://www.kb.cert.org/vuls/rss/
+    category: vulnerability research
+    source_type: government
+    priority: high
+
+  - name: Canadian Cyber Centre
+    url: https://cyber.gc.ca/api/v1/rss?lang=en
+    category: official alerts
+    source_type: government
+    priority: medium
+
+  - name: GovCERT.ch
+    url: https://www.govcert.admin.ch/blog/index.xml
+    category: official alerts
+    source_type: government
+    priority: medium
+
+  - name: HKCERT
+    url: https://www.hkcert.org/rss/security-bulletin
+    category: official alerts
+    source_type: government
+    priority: low
+
+  - name: SingCERT
+    url: https://www.csa.gov.sg/singcert/rss
+    category: official alerts
+    source_type: government
+    priority: medium
+
+  - name: ENISA Publications
+    url: https://www.enisa.europa.eu/publications/RSS
+    category: official reports
+    source_type: government
+    priority: low
+
+  - name: CISA ICS-CERT
+    url: https://www.cisa.gov/uscert/ics/advisories/advisories.xml
+    category: ics security
+    source_type: government
+    priority: critical
+
+  - name: NSA Cybersecurity
+    url: https://www.nsa.gov/DesktopModules/ArticleCS/RSS.ashx?max=10&portalId=1&catId=1626
+    category: official alerts
+    source_type: government
+    priority: high
+
+  # ============================================
+  # ADDITIONAL SECURITY NEWS (9 sources)
+  # ============================================
+  - name: SecurityWeek
+    url: https://www.securityweek.com/feed/
+    category: security news
+    source_type: blog
+    priority: medium
+
+  - name: CyberScoop
+    url: https://www.cyberscoop.com/feed/
+    category: security news
+    source_type: blog
+    priority: medium
+
+  - name: Infosecurity Magazine
+    url: https://www.infosecurity-magazine.com/rss/news/
+    category: security news
+    source_type: blog
+    priority: medium
+
+  - name: The Record by Recorded Future
+    url: https://therecord.media/feed/
+    category: security news
+    source_type: blog
+    priority: medium
+
+  - name: Help Net Security
+    url: https://www.helpnetsecurity.com/feed/
+    category: security news
+    source_type: blog
+    priority: medium
+
+  - name: PortSwigger Daily Swig
+    url: https://portswigger.net/daily-swig/rss
+    category: security news
+    source_type: blog
+    priority: medium
+
+  - name: BleepingComputer Vulnerabilities
+    url: https://www.bleepingcomputer.com/feed/vulnerabilities/
+    category: vulnerability alerts
+    source_type: blog
+    priority: high
+
+  - name: BleepingComputer Ransomware
+    url: https://www.bleepingcomputer.com/feed/ransomware/
+    category: ransomware tracking
+    source_type: blog
+    priority: critical
+
+  - name: CSO Online
+    url: https://www.csoonline.com/feed/
+    category: security news
+    source_type: blog
+    priority: medium
